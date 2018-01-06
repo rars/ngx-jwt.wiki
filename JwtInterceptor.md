@@ -1,4 +1,4 @@
-# JwtInterceptor
+# Description
 The `JwtInterceptor` intercepts HTTP requests and inserts an `Authorization` header field into the request before it is sent to its target. The `Authorization` header field is added as
 ```
 Authorization: <type> <token>
